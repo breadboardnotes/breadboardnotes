@@ -10,5 +10,6 @@ Small tools taken out of those write-ups, so the numbers in them can be checked:
 | --- | --- |
 | [modbus-rtu-frames](https://github.com/breadboardnotes/modbus-rtu-frames) | CRC-16/MODBUS, frame builders for function 03/04/05, and a decoder, in Python |
 | [mqtt-wire-dump](https://github.com/breadboardnotes/mqtt-wire-dump) | An MQTT 3.1.1 client with no MQTT library in it: every packet built and decoded by hand |
+| [4-20ma-loop-calc](https://github.com/breadboardnotes/4-20ma-loop-calc) | Shunt choice, supply budget and two-point calibration for a 4-20 mA input |
 
 Everything here is MIT licensed unless a repository says otherwise.
